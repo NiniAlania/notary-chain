@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Wallet adapter modal styling overrides */
+.wallet-adapter-button {
+  @apply !bg-solana-purple hover:!bg-purple-700 !transition-colors !rounded-lg !font-semibold;
+}
+
+.wallet-adapter-modal-wrapper {
+  @apply !bg-gray-900;
+}

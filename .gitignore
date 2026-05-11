@@ -1,0 +1,18 @@
+# Rust / Anchor
+target/
+.anchor/
+
+# Node
+node_modules/
+app/node_modules/
+
+# Next.js
+app/.next/
+app/out/
+
+# Environment (contains program ID — add manually in Vercel)
+app/.env.local
+
+# Solana keypairs — never commit these
+target/deploy/notary-keypair.json
+*.json.bak
